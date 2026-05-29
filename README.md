@@ -13,4 +13,7 @@ Myself AREEJ AMIN ,I am  passionate web developer and quick learner i have also 
  What I learned: I learned how to plan a UI layout and organize complex elements semantically using proper HTML tags to build a clean webpage of e-commerce website.
 
 VIDEO LINK FOR VERSION A OF MANUAL ASSIGNMENT 
+link
+https://youtu.be/VcpxST0EO-s?si=z224ZIzEy6Y-98tm
+
 
